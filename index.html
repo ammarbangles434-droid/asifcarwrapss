@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="Asif Car Wrap - Best Car Wrapping & Decoration Center in Lahore. Premium car wrap, PPF, detailing, interior cleaning, ceramic coating.">
+  <title>Asif Car Wrap | Best Car Wrapping & Decoration Center Lahore</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #0a0a0a;
+      color: #eaeaea;
+      scroll-behavior: smooth;
+    }
+    :root {
+      --gold: #d4af37;
+      --gold-dark: #b8960c;
+      --card-bg: #141414;
+      --border-glow: rgba(212, 175, 55, 0.25);
+    }
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+    section {
+      padding: 90px 0;
+      border-bottom: 1px solid var(--border-glow);
+    }
+    h2 {
+      font-size: 2.6rem;
+      font-weight: 700;
+      text-align: center;
+      margin-bottom: 56px;
+      letter-spacing: -0.02em;
+    }
+    h2:after {
+      content: '';
+      display: block;
+      width: 80px;
+      height: 3px;
+      background: var(--gold);
+      margin: 16px auto 0;
+      border-radius: 4px;
+    }
+    .gold-text {
+      color: var(--gold);
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 14px 36px;
+      font-weight: 600;
+      border-radius: 50px;
+      transition: all 0.3s ease;
+      text-decoration: none;
+      font-size: 1rem;
+      border: none;
+      cursor: pointer;
+    }
+    .btn-primary {
+      background: var(--gold);
+      color: #0a0a0a;
+      box-shadow: 0 8px 20px rgba(212, 175, 55, 0.25);
+    }
+    .btn-primary:hover {
+      background: var(--gold-dark);
+      transform: translateY(-3px);
+    }
+    .btn-outline {
+      border: 2px solid var(--gold);
+      background: transparent;
+      color: var(--gold);
+    }
+    .btn-outline:hover {
+      background: var(--gold);
+      color: #0a0a0a;
+      transform: translateY(-3px);
+    }
+    /* Navbar */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(10, 10, 10, 0.96);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-glow);
+      padding: 16px 0;
+    }
+    .nav-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .logo-area {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .logo-img {
+      height: 45px;
+      width: auto;
+      border-radius: 8px;
+    }
+    .logo-text {
+      font-size: 1.7rem;
+      font-weight: 800;
+      text-decoration: none;
+      color: white;
+    }
+    .logo-text span {
+      color: var(--gold);
+    }
+    .nav-links {
+      display: flex;
+      gap: 36px;
+      list-style: none;
+    }
+    .nav-links a {
+      text-decoration: none;
+      color: #e0e0e0;
+      font-weight: 500;
+      transition: 0.2s;
+    }
+    .nav-links a:hover, .nav-links a.active {
+      color: var(--gold);
+    }
+    .menu-icon {
+      display: none;
+      font-size: 1.8rem;
+      cursor: pointer;
+      color: var(--gold);
+    }
+    /* Hero with your theme background */
+    .hero {
+      background: linear-gradient(135deg, rgba(0,0,0,0.85), rgba(0,0,0,0.7)), url('https://i.postimg.cc/FKsQf7qv/Whats-App-Image-2026-04-21-at-7-01-18-AM.jpg');
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      min-height: 90vh;
+      display: flex;
+      align-items: center;
+      text-align: center;
+    }
+    .hero-content {
+      max-width: 850px;
+      margin: 0 auto;
+    }
+    .hero h1 {
+      font-size: 3.8rem;
+      font-weight: 800;
+      margin-bottom: 20px;
+      line-height: 1.2;
+    }
+    .hero p {
+      font-size: 1.25rem;
+      margin-bottom: 35px;
+      opacity: 0.9;
+    }
+    .hero-buttons {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    /* Services */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 32px;
+    }
+    .service-card {
+      background: var(--card-bg);
+      padding: 38px 24px;
+      border-radius: 28px;
+      text-align: center;
+      border: 1px solid var(--border-glow);
+      transition: 0.3s;
+    }
+    .service-card:hover {
+      transform: translateY(-8px);
+      border-color: var(--gold);
+    }
+    .service-icon {
+      font-size: 3rem;
+      color: var(--gold);
+      margin-bottom: 22px;
+    }
+    /* Gallery - broken images auto hide */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 25px;
+    }
+    .gallery-item {
+      overflow: hidden;
+      border-radius: 20px;
+      aspect-ratio: 4/3;
+      border: 1px solid #2a2a2a;
+      background: #111;
+    }
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: 0.5s;
+    }
+    .gallery-item:hover img {
+      transform: scale(1.05);
+    }
+    /* Pricing */
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 32px;
+    }
+    .pricing-card {
+      background: var(--card-bg);
+      border-radius: 32px;
+      padding: 40px 28px;
+      text-align: center;
+      border: 1px solid var(--border-glow);
+      transition: 0.3s;
+    }
+    .pricing-card.featured {
+      border: 2px solid var(--gold);
+    }
+    .price {
+      font-size: 2.8rem;
+      font-weight: 800;
+      margin: 24px 0;
+      color: var(--gold);
+    }
+    .price span {
+      font-size: 1rem;
+      font-weight: 400;
+    }
+    .pricing-card ul {
+      list-style: none;
+      margin: 28px 0;
+    }
+    .pricing-card li {
+      margin: 12px 0;
+    }
+    .pricing-card li i {
+      color: var(--gold);
+      margin-right: 8px;
+    }
+    /* Testimonials */
+    .testimonial-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+    }
+    .testimonial-card {
+      background: var(--card-bg);
+      padding: 32px;
+      border-radius: 28px;
+      border-left: 5px solid var(--gold);
+    }
+    .stars {
+      color: var(--gold);
+      margin-bottom: 18px;
+    }
+    /* Contact */
+    .contact-wrapper {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 50px;
+    }
+    .contact-form input, .contact-form textarea {
+      width: 100%;
+      padding: 16px 20px;
+      margin-bottom: 20px;
+      background: #1c1c1c;
+      border: 1px solid #333;
+      border-radius: 20px;
+      color: white;
+      font-family: inherit;
+    }
+    .contact-form input:focus, .contact-form textarea:focus {
+      border-color: var(--gold);
+      outline: none;
+    }
+    .contact-form button {
+      width: 100%;
+    }
+    .info-details {
+      background: var(--card-bg);
+      padding: 32px;
+      border-radius: 32px;
+    }
+    .info-item {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      margin-bottom: 28px;
+      flex-wrap: wrap;
+    }
+    .info-item i {
+      font-size: 1.8rem;
+      color: var(--gold);
+      width: 45px;
+    }
+    .info-item a {
+      color: #eaeaea;
+      text-decoration: none;
+    }
+    .info-item a:hover {
+      color: var(--gold);
+    }
+    .btn-small {
+      padding: 8px 18px;
+      font-size: 0.85rem;
+    }
+    /* Footer */
+    .footer {
+      background: #050505;
+      padding: 60px 0 30px;
+      text-align: center;
+      border-top: 1px solid var(--border-glow);
+    }
+    .social-icons {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      margin-bottom: 30px;
+      flex-wrap: wrap;
+    }
+    .social-icons a {
+      color: #aaa;
+      font-size: 1.8rem;
+      transition: 0.2s;
+    }
+    .social-icons a:hover {
+      color: var(--gold);
+      transform: translateY(-3px);
+    }
+    /* Floating buttons */
+    .whatsapp-float {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      background: #25D366;
+      color: white;
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2rem;
+      z-index: 999;
+      text-decoration: none;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    }
+    .call-float {
+      position: fixed;
+      bottom: 30px;
+      right: 110px;
+      background: #3b82f6;
+      color: white;
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2rem;
+      z-index: 999;
+      text-decoration: none;
+    }
+    @media (max-width: 700px) {
+      .call-float { right: 100px; width: 50px; height: 50px; font-size: 1.5rem; }
+      .whatsapp-float { width: 50px; height: 50px; font-size: 1.5rem; }
+      .hero h1 { font-size: 2.4rem; }
+      .contact-wrapper { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 900px) {
+      .nav-links {
+        position: fixed;
+        top: 75px;
+        left: -100%;
+        background: #0a0a0a;
+        width: 70%;
+        height: 100vh;
+        flex-direction: column;
+        align-items: center;
+        padding-top: 60px;
+        transition: 0.3s;
+        gap: 40px;
+        border-right: 2px solid var(--gold);
+        z-index: 99;
+      }
+      .nav-links.active { left: 0; }
+      .menu-icon { display: block; }
+    }
+    .fade-up {
+      opacity: 0;
+      transform: translateY(40px);
+      transition: opacity 0.8s ease, transform 0.8s ease;
+    }
+    .fade-up.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="container nav-container">
+    <div class="logo-area">
+      <img src="https://i.postimg.cc/GtwBH1bm/ey-Jp-ZCI6Im1f-Njll-OTMz-ZTVj-Yz-Y0ODE5MTkz-Mzc0MWY0Yz-Fh-Ym-Zm-M2I6c2Vka-W1lbn-Q6Ly9k-Mm-Ey-MDY5Mm.jpg" alt="Logo" class="logo-img" onerror="this.style.display='none'">
+      <a href="#home" class="logo-text">ASIF <span>CAR WRAP</span></a>
+    </div>
+    <div class="menu-icon" id="menuIcon">
+      <i class="fas fa-bars"></i>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section id="home" class="hero">
+  <div class="hero-content">
+    <h1>Best Car Wrapping & <span class="gold-text">Decoration Center</span></h1>
+    <p>Premium car wrap, PPF, detailing, interior cleaning, and ceramic coating in Lahore. Restore your vehicle to showroom condition.</p>
+    <div class="hero-buttons">
+      <a href="https://wa.me/923215221369?text=Hello%20Asif%20Car%20Wrap!%20I%20want%20to%20book%20a%20service." target="_blank" class="btn btn-primary"><i class="fab fa-whatsapp"></i> Book Now</a>
+      <a href="tel:+923215221369" class="btn btn-outline"><i class="fas fa-phone-alt"></i> Call Us</a>
+    </div>
+  </div>
+</section>
+
+<!-- Services -->
+<section id="services">
+  <div class="container">
+    <h2>Our Premium Services</h2>
+    <div class="services-grid">
+      <div class="service-card fade-up"><div class="service-icon"><i class="fas fa-car-side"></i></div><h3>Car Wrapping</h3><p>Full color change, matte, gloss, satin & custom vinyl wraps.</p></div>
+      <div class="service-card fade-up"><div class="service-icon"><i class="fas fa-shield-alt"></i></div><h3>PPF Protection</h3><p>Paint Protection Film – self-healing, scratch-resistant.</p></div>
+      <div class="service-card fade-up"><div class="service-icon"><i class="fas fa-couch"></i></div><h3>Interior Cleaning</h3><p>Steam cleaning, upholstery shampoo, leather conditioning.</p></div>
+      <div class="service-card fade-up"><div class="service-icon"><i class="fas fa-water"></i></div><h3>Exterior Wash & Wax</h3><p>Hand wash, clay bar, premium wax & sealant.</p></div>
+      <div class="service-card fade-up"><div class="service-icon"><i class="fas fa-magic"></i></div><h3>Polishing & Buffing</h3><p>Machine polishing removes swirls, restores mirror finish.</p></div>
+      <div class="service-card fade-up"><div class="service-icon"><i class="fas fa-gem"></i></div><h3>Ceramic Coating</h3><p>9H nano ceramic coating, up to 5 years protection.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- About Us -->
+<section id="about">
+  <div class="container">
+    <h2>About Asif Car Wrap</h2>
+    <div style="max-width: 850px; margin: 0 auto; background: var(--card-bg); padding: 48px; border-radius: 40px; text-align: center; border: 1px solid var(--border-glow);" class="fade-up">
+      <p style="font-size: 1.1rem; margin-bottom: 24px;">With over a decade of expertise, <strong class="gold-text">Asif Car Wrap</strong> is Lahore's most trusted car wrapping, detailing, and decoration center. Our state-of-the-art workshop at Rimpa Plaza combines cutting-edge techniques with premium materials — from German vinyl wraps to top-tier ceramic coatings. We treat every car like our own, delivering showroom-quality results.</p>
+      <p><i class="fas fa-map-marker-alt gold-text"></i> <strong>Shop No-32 Rimpa Plaza Basement, 16a Abbott Road, Montgomery Rd, Lahore</strong></p>
+      <div style="margin-top: 24px;"><i class="fas fa-trophy gold-text"></i> 1000+ Happy Cars | 5-Star Rated | Lifetime Warranty on Select Wraps</div>
+    </div>
+  </div>
+</section>
+
+<!-- Projects Gallery - only working images will appear -->
+<section id="projects">
+  <div class="container">
+    <h2>Our Recent Projects</h2>
+    <div class="gallery-grid" id="galleryGrid"></div>
+  </div>
+</section>
+
+<!-- Pricing -->
+<section id="pricing">
+  <div class="container">
+    <h2>Pricing Plans</h2>
+    <div class="pricing-grid">
+      <div class="pricing-card fade-up"><h3>Basic</h3><div class="price">PKR 8,000<span>/car</span></div><ul><li><i class="fas fa-check-circle"></i> Hand Wash & Dry</li><li><i class="fas fa-check-circle"></i> Interior Vacuuming</li><li><i class="fas fa-check-circle"></i> Tire Dressing</li><li><i class="fas fa-check-circle"></i> Glass Cleaning</li></ul><a href="https://wa.me/923215221369?text=I'd%20like%20the%20Basic%20package%20for%20PKR%208000" target="_blank" class="btn btn-outline">Book via WhatsApp</a></div>
+      <div class="pricing-card featured fade-up"><h3>Standard</h3><div class="price">PKR 15,000<span>/car</span></div><ul><li><i class="fas fa-check-circle"></i> Everything in Basic +</li><li><i class="fas fa-check-circle"></i> Machine Polishing</li><li><i class="fas fa-check-circle"></i> Premium Wax Coat</li><li><i class="fas fa-check-circle"></i> Headlight Restoration</li><li><i class="fas fa-check-circle"></i> Leather Conditioning</li></ul><a href="https://wa.me/923215221369?text=I'd%20like%20the%20Standard%20package%20for%20PKR%2015000" target="_blank" class="btn btn-primary">Book Now →</a></div>
+      <div class="pricing-card fade-up"><h3>Premium</h3><div class="price">PKR 25,000<span>/car</span></div><ul><li><i class="fas fa-check-circle"></i> Full Paint Correction</li><li><i class="fas fa-check-circle"></i> Ceramic Coating (9H)</li><li><i class="fas fa-check-circle"></i> Interior Deep Steam</li><li><i class="fas fa-check-circle"></i> Plastic & Trim Revival</li><li><i class="fas fa-check-circle"></i> 1 Year Warranty</li></ul><a href="https://wa.me/923215221369?text=I'm%20interested%20in%20the%20Premium%20package%20PKR%2025000" target="_blank" class="btn btn-outline">WhatsApp Inquiry</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- Testimonials -->
+<section id="testimonials">
+  <div class="container">
+    <h2>What Our Clients Say</h2>
+    <div class="testimonial-grid">
+      <div class="testimonial-card fade-up"><div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><p>"Absolutely insane matte finish on my BMW! Asif bhai and team are true professionals. Highly recommended!"</p><h4>— Bilal Ahmed</h4><span>Lahore</span></div>
+      <div class="testimonial-card fade-up"><div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><p>"Got ceramic coating done on my new SUV. The gloss is unreal. Best detailing center in Lahore."</p><h4>— Sana Tariq</h4><span>Defence, Lahore</span></div>
+      <div class="testimonial-card fade-up"><div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><p>"Interior deep cleaning made it brand new! They removed every stain. Will come back for full wrap!"</p><h4>— Hamza Rauf</h4><span>Gulberg</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+  <div class="container">
+    <h2>Get In Touch</h2>
+    <div class="contact-wrapper">
+      <div class="contact-form fade-up">
+        <form id="contactForm">
+          <input type="text" id="name" placeholder="Your Name" required>
+          <input type="tel" id="phone" placeholder="Phone Number (WhatsApp)" required>
+          <textarea rows="4" id="message" placeholder="Tell us about your car & requirements..."></textarea>
+          <button type="submit" class="btn btn-primary"><i class="fas fa-paper-plane"></i> Send Message</button>
+        </form>
+        <div id="formStatus" style="margin-top: 16px; text-align: center;"></div>
+      </div>
+      <div class="info-details fade-up">
+        <div class="info-item"><i class="fas fa-map-marker-alt"></i><p>Shop No-32 Rimpa Plaza Basement, 16a Abbott Road, Montgomery Rd, Lahore</p></div>
+        <div class="info-item"><i class="fab fa-whatsapp"></i><div><a href="https://wa.me/923215221369" target="_blank">+92 321 5221369 (Tap to WhatsApp)</a><div class="button-group" style="margin-top:8px;"><a href="https://wa.me/923215221369?text=Hello%20Asif%20Car%20Wrap" target="_blank" class="btn btn-outline btn-small"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+923215221369" class="btn btn-outline btn-small"><i class="fas fa-phone"></i> Call Now</a></div></div></div>
+        <div class="info-item"><i class="fas fa-envelope"></i><a href="mailto:saimasif1627@gmail.com">saimasif1627@gmail.com</a></div>
+        <div class="info-item"><i class="fas fa-clock"></i><p>Mon - Sat: 10:00 AM – 8:00 PM<br>Sunday: By Appointment</p></div>
+        <div style="margin-top: 20px; border-radius: 20px; overflow:hidden;">
+          <iframe width="100%" height="200" style="border:0; border-radius: 16px;" loading="lazy" src="https://maps.google.com/?q=Shop%20No-32%20Rimpa%20Plaza%20Basement%2C%2016a%20Abbott%20Road%2C%20Montgomery%20Rd%2C%20Lahore&output=embed"></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="social-icons">
+      <a href="https://www.youtube.com/@carwrappinginpakistan548" target="_blank"><i class="fab fa-youtube"></i></a>
+      <a href="https://www.instagram.com/a_sanam7_5" target="_blank"><i class="fab fa-instagram"></i></a>
+      <a href="https://www.tiktok.com/@saimasif4475" target="_blank"><i class="fab fa-tiktok"></i></a>
+      <a href="https://www.facebook.com/asifcar2" target="_blank"><i class="fab fa-facebook-f"></i></a>
+      <a href="https://wa.me/923215221369" target="_blank"><i class="fab fa-whatsapp"></i></a>
+    </div>
+    <p>© 2026 Asif Car Wrap – Best Car Wrapping & Decoration Center, Lahore. All rights reserved.</p>
+  </div>
+</footer>
+
+<a href="https://wa.me/923215221369?text=Hello%20Asif%20Car%20Wrap%21" class="whatsapp-float" target="_blank"><i class="fab fa-whatsapp"></i></a>
+<a href="tel:+923215221369" class="call-float"><i class="fas fa-phone-alt"></i></a>
+
+<script>
+  // All your project images (only these 9)
+  const projectImages = [
+    "https://i.postimg.cc/q779JWtW/Whats-App-Image-2026-04-21-at-7-00-29-AM.jpg",
+    "https://i.postimg.cc/QtX0b7sL/Whats-App-Image-2026-04-20-at-5-49-10-AM-(2).jpg",
+    "https://i.postimg.cc/c4N2gvgD/Whats-App-Image-2026-04-21-at-7-00-46-AM.jpg",
+    "https://i.postimg.cc/Wz9ZvDQh/clarity-coat-f-YDCMIQ4p-g-unsplash.jpg",
+    "https://i.postimg.cc/hv3XYkdz/denin-lawley-YWl9W8i-Bi-Uk-unsplash.jpg",
+    "https://i.postimg.cc/brFZ57tR/eyosias-g-Oi-D0c02fa-H8-unsplash-(1).jpg",
+    "https://i.postimg.cc/fLCtctW0/Whats-App-Image-2026-04-21-at-7-00-29-AM.jpg",
+    "https://i.postimg.cc/B6pLTLZ8/Whats-App-Image-2026-04-21-at-7-00-58-AM.jpg",
+    "https://i.postimg.cc/wvgRRczh/Whats-App-Image-2026-04-21-at-7-01-10-AM.jpg"
+  ];
+  
+  const galleryGrid = document.getElementById("galleryGrid");
+  if(galleryGrid) {
+    projectImages.forEach(imgUrl => {
+      const div = document.createElement("div");
+      div.className = "gallery-item fade-up";
+      // onerror will hide the entire gallery item if image fails to load
+      div.innerHTML = `<img src="${imgUrl}" alt="Car wrap project" loading="lazy" onerror="this.parentElement.style.display='none'">`;
+      galleryGrid.appendChild(div);
+    });
+  }
+
+  // Mobile menu toggle
+  const menuIcon = document.getElementById('menuIcon');
+  const navLinks = document.getElementById('navLinks');
+  menuIcon?.addEventListener('click', () => navLinks.classList.toggle('active'));
+  document.querySelectorAll('.nav-links a').forEach(link => {
+    link.addEventListener('click', () => navLinks.classList.remove('active'));
+  });
+
+  // Scroll reveal animation
+  const fadeElements = document.querySelectorAll('.fade-up');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if(entry.isIntersecting) entry.target.classList.add('visible');
+    });
+  }, { threshold: 0.15 });
+  fadeElements.forEach(el => observer.observe(el));
+
+  // Contact form -> WhatsApp direct
+  const contactForm = document.getElementById('contactForm');
+  const formStatus = document.getElementById('formStatus');
+  contactForm?.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const name = document.getElementById('name').value.trim();
+    const phone = document.getElementById('phone').value.trim();
+    const message = document.getElementById('message').value.trim();
+    if(!name || !phone) {
+      formStatus.innerHTML = '<span style="color:#d4af37;">❌ Please fill name and phone number.</span>';
+      return;
+    }
+    const whatsappMsg = `Hello Asif Car Wrap!%0AName: ${encodeURIComponent(name)}%0APhone: ${encodeURIComponent(phone)}%0AMessage: ${encodeURIComponent(message || 'I want to book a service.')}`;
+    window.open(`https://wa.me/923215221369?text=${whatsappMsg}`, '_blank');
+    formStatus.innerHTML = '<span style="color:#d4af37;">✅ Redirecting to WhatsApp... We will respond shortly.</span>';
+    contactForm.reset();
+    setTimeout(() => formStatus.innerHTML = '', 4000);
+  });
+
+  // Smooth scroll & active nav highlight
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function(e) {
+      const target = document.querySelector(this.getAttribute('href'));
+      if(target) {
+        e.preventDefault();
+        target.scrollIntoView({ behavior: 'smooth' });
+      }
+    });
+  });
+  window.addEventListener('scroll', () => {
+    let current = "";
+    document.querySelectorAll("section").forEach(section => {
+      if(window.scrollY >= section.offsetTop - 100) current = section.getAttribute("id");
+    });
+    document.querySelectorAll(".nav-links a").forEach(link => {
+      link.classList.remove("active");
+      if(link.getAttribute("href") === `#${current}`) link.classList.add("active");
+    });
+  });
+</script>
+</body>
+</html>
